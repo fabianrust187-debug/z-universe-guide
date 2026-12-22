@@ -1,0 +1,17 @@
+:root{--bg:#0b1020;--card:#151b31;--text:#eef1ff;--muted:#9aa4c7;--accent:#f97316;--accent2:#facc15}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial,sans-serif;background:var(--bg);color:var(--text)}
+a{color:var(--accent2)}main{max-width:1100px;margin:0 auto;padding:24px 16px 48px}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;background:#0e1430;position:sticky;top:0;flex-wrap:wrap;gap:10px}
+.logo{font-size:22px;font-weight:800;color:#fff;text-decoration:none}.logo span{color:var(--accent)}
+.nav nav{display:flex;gap:16px;flex-wrap:wrap}.nav nav a{color:var(--text);text-decoration:none}.nav nav a.active{color:var(--accent2);font-weight:700}
+.hero{text-align:center;padding:48px 16px;background:radial-gradient(circle at 50% 0%,#3b2a63,#0b1020 70%);border-radius:16px}
+.hero h1{font-size:40px;margin:0 0 12px}.hero h1 span{color:var(--accent)}
+.btn{display:inline-block;background:var(--accent);color:#fff;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:700;margin:6px}.btn.ghost{background:transparent;border:2px solid var(--accent);color:var(--accent)}
+.stats{display:flex;justify-content:center;gap:28px;flex-wrap:wrap;margin-top:28px}.stats div{display:flex;flex-direction:column}.stats strong{font-size:20px;color:var(--accent2)}.stats span{color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin:14px 0}
+.card{background:var(--card);border:1px solid #232b4d;border-radius:12px;padding:16px;margin:10px 0}
+.card h3{margin:6px 0}.muted{color:var(--muted)}.note{background:#2a2118;border-left:3px solid var(--accent);padding:8px;border-radius:6px;font-size:14px}
+.tier{display:inline-block;padding:2px 10px;border-radius:6px;font-weight:800;color:#111}.tSSS{background:#ef4444;color:#fff}.tSS{background:#f97316}.tS{background:#facc15}.tA{background:#4ade80}.tB{background:#60a5fa}.tC{background:#a78bfa}
+code{background:#0e1430;padding:3px 8px;border-radius:6px;color:var(--accent2);font-size:16px}
+table{width:100%;border-collapse:collapse}th,td{border-bottom:1px solid #232b4d;padding:10px;text-align:left}
+footer{border-top:1px solid #232b4d;padding:24px 20px;text-align:center;color:var(--muted);font-size:14px}

@@ -7,6 +7,6 @@ npm run dev
 npm run build   # production build into dist/
 ```
 ## Deploy (Cloudflare Pages)
-Connect this repo in Cloudflare Pages, build command `npm run build`, output `dist`, and add a `_redirects` SPA fallback (`/* /index.html 200`) – or use the existing Mini Legion project's settings as template. GA4: add the measurement snippet in index.html once a property exists (intentionally not pre-filled with another site's ID).
+Cloudflare Pages project `z-universe-guide` is connected to this repo (created Dec 22, 2026, modelled on Mini Legion): build command `npm run build`, output `dist`, production branch `main`, site at https://z-universe-guide.pages.dev – the `_redirects` SPA fallback ships in `public/`. GA4: add the measurement snippet in index.html once a property exists (intentionally not pre-filled with another site's ID).
 ## Data policy
 No invented stats. Tier/code data cites its public source and date on each page; unverified items are labelled "to be verified".

@@ -1,5 +1,6 @@
 import { Link, useParams } from 'react-router-dom'
 import { fighters, fightersBySlug, fighterSlug, bestTeammates, SOURCE_TIER } from '../data/game'
+import FighterArt from '../components/FighterArt'
 
 export default function CharacterDetail() {
   const { slug } = useParams()
@@ -17,13 +18,14 @@ export default function CharacterDetail() {
     <p><Link to="/characters">← All characters</Link></p>
     <span className={`tier t${fighter.tier}`}>{fighter.tier}</span>
     <h1>{fighter.name}</h1>
+    <FighterArt fighter={fighter} large />
     <p>{fighter.element} · {fighter.role}</p>
     <div className="card"><h3>Focus</h3><p>{fighter.focus}</p>
       {fighter.note && <p className="note">📝 {fighter.note}</p>}
     </div>
     <h2>🤝 Best Teammates</h2>
     <p className="muted">Editorial synergy picks based on roles, derived from the roster data on this site: supports are paired with damage dealers and a tank, damage dealers with supports, and so on. These are general role-coverage recommendations – no specific in-game synergy effects are claimed or invented.</p>
-    <div className="grid">{mates.map(m => <div className="card" key={m.name}><span className={`tier t${m.tier}`}>{m.tier}</span><h3><Link to={`/characters/${fighterSlug(m.name)}`}>{m.name}</Link></h3><p>{m.element} · {m.role}</p><p className="muted">{m.focus}</p></div>)}</div>
+    <div className="grid">{mates.map(m => <div className="card" key={m.name}><FighterArt fighter={m} /><span className={`tier t${m.tier}`}>{m.tier}</span><h3><Link to={`/characters/${fighterSlug(m.name)}`}>{m.name}</Link></h3><p>{m.element} · {m.role}</p><p className="muted">{m.focus}</p></div>)}</div>
     <h2>📊 Skills & Numbers</h2>
     <div className="card"><p><strong>Skills & numbers: to be verified in game.</strong></p>
       <p className="muted">We publish exact skill values only after checking them in game ourselves – we do not invent stats. Tier, element, role and focus above come from {SOURCE_TIER}. See where {fighter.name} ranks on the <Link to="/tier-list">tier list</Link> or in the editor’s <Link to="/meta-team">meta team</Link>.</p>

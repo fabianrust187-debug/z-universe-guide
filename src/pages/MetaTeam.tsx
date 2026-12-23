@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { fighters, metaRoster, fighterSlug, SOURCE_TIER, type MetaGroup } from '../data/game'
+import FighterArt from '../components/FighterArt'
 
 const byName = new Map(fighters.map(f => [f.name, f]))
 const groups: { id: MetaGroup; title: string; blurb: string }[] = [
@@ -22,6 +23,7 @@ export default function MetaTeam() {
           {metaRoster.filter(p => p.group === g.id).map(p => {
             const f = byName.get(p.name)!
             return (<div className="card" key={p.name}>
+              <FighterArt fighter={f} />
               <span className={`tier t${f.tier}`}>{f.tier}</span>
               <h3>#{metaRoster.indexOf(p) + 1} <Link to={`/characters/${fighterSlug(f.name)}`}>{f.name}</Link></h3>
               <p>{f.element} · {f.role}</p>

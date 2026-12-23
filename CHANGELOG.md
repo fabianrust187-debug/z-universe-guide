@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.2 – Tier List community-adjusted – Dec 23, 2026
+- **Tier List v2, community-adjusted** (feedback from the Discord launch post): **Super Saiyan Blue Vegito A → S** – UTR base stats and Potential upside are too high for A, but the kit is swingy (random Potential buffs, low skill scaling), so S on stats and potential, not SS. **Toppo SS → S** – Revive, True Damage and Collapse are strong, but his damage and overall impact sit below the SS core.
+- **Super Saiyan Blue Goku stays S**, now listed at the top of the S tier with the note: best Sub-DPS, pairs with Caulifla, Destruction debuff cuts enemy DEF by 20%.
+- Tier List page now shows "Updated Dec 23, 2026 — Community-adjusted v2" and a "Why we changed it" box explaining the two moves. This list is player-made – feedback welcome.
+- No other tiers changed. Goku Black (Rose) stays SS on paper; Fabian's editorial practice note on him is unchanged.
+
 ## v2.1 – Character artwork – Dec 23, 2026
 - **Artwork for all 54 fighters**: every character card (overview), every character detail page (large hero art) and every Meta Team card now shows the fighter's official Dragon Ball artwork. 34 images come from the Dragon Ball API (dragonball-api.com), 20 from the Dragon Ball Wiki (Fandom) – every URL was verified live (HTTP 200, image) before publishing.
 - Form-accurate picks where the sources offer them (e.g. Golden Frieza uses the golden form, Super Saiyan Blue Goku/Vegeta/Vegito use the Blue forms, Super Saiyan 4 Vegeta uses the SSJ4 artwork).

@@ -3,6 +3,8 @@ const order: Tier[] = ['SSS','SS','S','A','B','C']
 export default function TierList() {
   return (<section><h1>Tier List – Best Characters</h1>
     <p className="muted">Community tier list, based on {SOURCE_TIER}. Rankings reflect each character’s performance and impact in their best environment, per the source. This is a community assessment, not official data – and we rank for long-term meta, roles and synergies, not momentary power. Entries with an editorial note include hands-on impressions from our own account (74+ hours played) and are labelled as such.</p>
+    <p><strong>Updated Dec 23, 2026 — Community-adjusted v2</strong></p>
+    <div className="card"><h2>Why we changed it</h2><p>We listened to the feedback from our Discord post: Super Saiyan Blue Vegito in A and Toppo in SS did not reflect how these fighters actually feel in game. So in this v2 we moved Vegito up to S – his UTR base stats and Potential upside are too high for A, even though his kit is swingy – and Toppo down to S, because his damage and overall impact sit below the SS core despite Revive, True Damage and Collapse. Super Saiyan Blue Goku stays in S, now at the top of the tier as the best Sub-DPS. This list is player-made, not official – feedback and tier discussions are very welcome.</p></div>
     {order.map(t => <div key={t}><h2><span className={`tier t${t}`}>{t}</span></h2><div className="grid">{fighters.filter(f=>f.tier===t).map(f => <div className="card" key={f.name}><h3>{f.name}</h3><p>{f.element} · {f.role}</p><p className="muted">{f.focus}</p>{f.note && <p className="note">📝 {f.note}</p>}</div>)}</div></div>)}
   </section>)
 }

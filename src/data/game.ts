@@ -75,3 +75,58 @@ export const codes: Code[] = [
   { code: 'SA999', reward: '3 Advanced Treasure Map, 50k Zeni' },
   { code: 'VIP666', reward: 'Free rewards – exact reward to be verified in game', added: 'Listed by other code trackers (Oct 2026), not on the Gamegoin list' },
 ]
+
+// --- v2 helpers: slugs, meta roster, rule-based teammate picks ---------------
+
+/** URL slug for a fighter name, e.g. "Goku Black (Rose)" -> "goku-black-rose". */
+export function fighterSlug(name: string): string {
+  return name.toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
+}
+/** Map slug -> fighter. Slugs are checked for collisions at build time by the
+ *  sitemap generation and are unique for the current 54-fighter roster. */
+export const fightersBySlug: Map<string, Fighter> = (() => {
+  const m = new Map<string, Fighter>()
+  for (const f of fighters) {
+    const s = fighterSlug(f.name)
+    if (m.has(s)) throw new Error(`Slug collision: ${s}`)
+    m.set(s, f)
+  }
+  return m
+})()
+
+const tierRank: Record<Tier, number> = { SSS: 0, SS: 1, S: 2, A: 3, B: 4, C: 5 }
+const roleHas = (f: Fighter, kw: string) => f.role.includes(kw)
+const isSupport = (f: Fighter) => roleHas(f, 'Support')
+const isTank = (f: Fighter) => roleHas(f, 'Tank')
+const isDps = (f: Fighter) => !isSupport(f) && (roleHas(f, 'Warrior') || roleHas(f, 'Assassin') || roleHas(f, 'Elemental'))
+
+/** Editorial synergy picks, purely rule-based from the roster data above:
+ *  supports get top DPS + a tank, tanks get supports + DPS, DPS fighters get
+ *  supports + a tank + another DPS. No in-game synergy effects are claimed. */
+export function bestTeammates(f: Fighter): Fighter[] {
+  const others = fighters.filter(o => o.name !== f.name)
+  const byTier = (a: Fighter, b: Fighter) => tierRank[a.tier] - tierRank[b.tier] || fighters.indexOf(a) - fighters.indexOf(b)
+  let picks: Fighter[]
+  if (isSupport(f)) picks = [...others.filter(isDps).sort(byTier).slice(0, 3), ...others.filter(isTank).sort(byTier).slice(0, 1)]
+  else if (isTank(f)) picks = [...others.filter(isSupport).sort(byTier).slice(0, 2), ...others.filter(isDps).sort(byTier).slice(0, 2)]
+  else picks = [...others.filter(isSupport).sort(byTier).slice(0, 2), ...others.filter(isTank).sort(byTier).slice(0, 1), ...others.filter(isDps).sort(byTier).slice(0, 1)]
+  return [...new Map(picks.map(p => [p.name, p])).values()].slice(0, 4)
+}
+
+export type MetaGroup = 'Core' | 'Strong' | 'Bench'
+export interface MetaPick { name: string; group: MetaGroup; reason: string; editorial?: string }
+/** The editor's known roster (Fabian's own fighters), ranked by long-term meta
+ *  value – roles and synergies over momentary power. Reasons are derived only
+ *  from the focus texts of the tier-list source above; the two editorial
+ *  verdicts are Fabian's hands-on impressions (74h played), labelled as such. */
+export const metaRoster: MetaPick[] = [
+  { name: 'Super Saiyan Caulifla', group: 'Core', reason: 'Main DPS of the roster: the source list credits her with the best raw DPS numbers and strong survivability – she is the damage dealer everything else in the team is built around.', editorial: 'Editorial verdict (Fabian, 74h played): one of the strongest fighters in real fights – practice confirms the paper ranking here.' },
+  { name: 'Golden Frieza', group: 'Core', reason: 'The team’s Rage battery: he steals enemy Rage and shares it with all allies, so the whole team’s Ultimates come out more often. A synergy piece first, damage dealer second – and hard to kill for a Warrior.' },
+  { name: 'Kami Piccolo', group: 'Core', reason: 'Team-wide multiplier: ATK, Lifesteal and Haste buffs for all allies raise the output and sustain of every other slot at the same time.' },
+  { name: 'Whis', group: 'Core', reason: 'The sustain core: damage sharing (Soul Link), massive healing and a shield, plus debuff dispel. He keeps the DPS alive long enough for the Rage engine and the buffs to pay off.' },
+  { name: 'Super Saiyan Blue Vegeta', group: 'Strong', reason: 'Second buffer and hybrid damage: his teamwide ATK/Crit buff stacks on top of Piccolo’s buffs, and self-healing lets him stay in the fight without needing a support slot of his own.' },
+  { name: 'Super Saiyan Blue Goku', group: 'Strong', reason: 'Sub-DPS next to Caulifla – the source list suggests exactly this pairing. Burst combo damage plus a DEF-reduction debuff that makes the main DPS hit harder.' },
+  { name: 'Android 17', group: 'Strong', reason: 'Second sustain layer: defensive healing and a shield. Overlaps with Whis on paper, but valuable in modes where one support is not enough or the roster is split across teams.' },
+  { name: 'Majin Buu', group: 'Bench', reason: 'Durable control option: AOE Imprison plus invincibility and HP regeneration on fatal damage. Situational – bring him when survivability and crowd control matter more than raw damage.' },
+  { name: 'Goku Black (Rose)', group: 'Bench', reason: 'On paper an SS-tier kit (DOT, Silence, Stun, Rage Lock, Lifesteal, True Damage, Execute) – but he sits on the bench in this ranking on editorial grounds, see the note.', editorial: 'Editorial downgrade (Fabian, 74h played): in real fights he felt noticeably weaker than his SS ranking suggests. The source tier stays SS – this recommendation deliberately does not follow it until practice proves otherwise.' },
+]

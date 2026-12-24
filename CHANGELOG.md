@@ -1,5 +1,10 @@
 # Changelog
 
+## v2.3 – Endgame Team Builds – Dec 24, 2026
+- **Endgame Team Builds** added to the Meta Team page (/meta-team), below the editor's own roster (Core / Strong / Bench unchanged): three 5-fighter endgame compositions built only from the kit facts already in the data – **Caulifla Burst Core** (Caulifla + SSB Goku + Kami Piccolo + Golden Frieza + ToP No. 17), **Blue Vegeta Carry (no Caulifla needed)** (SSB Vegeta + SSB Vegito + Kami Piccolo + Golden Frieza + ToP No. 17, with the community note that a Blue Vegeta investment is not wasted without Caulifla dupes) and **Broly Destruction Sustain** (Broly + Toppo + Goku Black (Rose) + Vados and Champa + ToP No. 17, with Fabian's honest practice note on Rosé kept). Each build shows the fighters with artwork, a "Why it works" and a "Who it's for" line.
+- Tier List page gains a small link hint to the Endgame Team Builds on /meta-team.
+- No tier changes.
+
 ## v2.2 – Tier List community-adjusted – Dec 23, 2026
 - **Tier List v2, community-adjusted** (feedback from the Discord launch post): **Super Saiyan Blue Vegito A → S** – UTR base stats and Potential upside are too high for A, but the kit is swingy (random Potential buffs, low skill scaling), so S on stats and potential, not SS. **Toppo SS → S** – Revive, True Damage and Collapse are strong, but his damage and overall impact sit below the SS core.
 - **Super Saiyan Blue Goku stays S**, now listed at the top of the S tier with the note: best Sub-DPS, pairs with Caulifla, Destruction debuff cuts enemy DEF by 20%.

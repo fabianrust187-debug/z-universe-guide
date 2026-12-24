@@ -9,6 +9,7 @@ const titles: Record<string, string> = {
   '/codes': 'Redeem Codes (Dec 2026) – Z Universe: Energy Burst | Z Universe Guide',
   '/characters': 'Characters & Roster – Z Universe: Energy Burst | Z Universe Guide',
   '/meta-team': 'Meta Team – Best Team from the Editor’s Roster | Z Universe Guide',
+  '/utr-heroes': 'UTR Heroes – Skill Overview | Z Universe Guide',
   '/guides/beginner': 'Beginner & Reroll Guide – Z Universe: Energy Burst | Z Universe Guide',
   '/about': 'About & Disclaimer | Z Universe Guide',
 }
@@ -31,6 +32,7 @@ export default function Layout() {
           <NavLink to="/codes">Codes</NavLink>
           <NavLink to="/characters">Characters</NavLink>
           <NavLink to="/meta-team">Meta Team</NavLink>
+          <NavLink to="/utr-heroes">UTR Heroes</NavLink>
           <NavLink to="/guides/beginner">Beginner Guide</NavLink>
           <NavLink to="/about">About</NavLink>
         </nav>

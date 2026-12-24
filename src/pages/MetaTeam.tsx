@@ -1,12 +1,36 @@
 import { Link } from 'react-router-dom'
-import { fighters, metaRoster, fighterSlug, SOURCE_TIER, type MetaGroup } from '../data/game'
+import { fighters, fighterSlug, SOURCE_TIER } from '../data/game'
 import FighterArt from '../components/FighterArt'
 
 const byName = new Map(fighters.map(f => [f.name, f]))
-const groups: { id: MetaGroup; title: string; blurb: string }[] = [
-  { id: 'Core', title: '⭐ Core – build around these', blurb: 'The four pillars of the roster: damage, Rage, buffs and sustain. If resources are limited, invest here first.' },
-  { id: 'Strong', title: '💪 Strong – first picks after the core', blurb: 'High-value fighters that complete the team picture: a second buffer, a sub-DPS and a second sustain layer.' },
-  { id: 'Bench', title: '🪑 Bench – situational', blurb: 'Useful in the right mode or matchup, but not where long-term resources should go first.' },
+const currentTeam: { heading: string; members: { name: string; meta: string; text: string }[] }[] = [
+  {
+    heading: '🛡️ Front Row',
+    members: [
+      { name: 'Broly', meta: 'UTR · Lv. 800 · 2★ · Linked', text: 'Main tank & damage, Rampage carry.' },
+      { name: 'Golden Frieza', meta: 'UR · Lv. 850', text: 'Rage battery & control.' },
+    ],
+  },
+  {
+    heading: '🎯 Back Row',
+    members: [
+      { name: 'Super Saiyan Blue Vegito', meta: 'UTR · Lv. 900 · 3★ · Linked', text: 'Control & damage, ~2.02M power, my strongest single hero.' },
+      { name: 'Super Saiyan Caulifla', meta: 'SSR+ · Lv. 900 · 2★', text: 'AoE damage core.' },
+      { name: 'Vados and Champa', meta: 'UTR · Lv. 850 · 3★ · Linked to Kami Piccolo', text: 'Healing & debuff cleanse; the link gives them Piccolo\u2019s level and stars.' },
+    ],
+  },
+  {
+    heading: '🆘 Assist',
+    members: [
+      { name: 'Super Saiyan 4 Vegeta', meta: 'UR · Lv. 800 · 5★', text: 'Assist slot.' },
+    ],
+  },
+]
+const bench: { name: string; meta: string; text: string }[] = [
+  { name: 'Kami Piccolo', meta: 'UR · Lv. 850 · 3★', text: 'now my link partner for Vados; still my first swap-in when I need his ATK/Lifesteal/Haste buffs.' },
+  { name: 'Super Saiyan Blue Goku', meta: 'UR · Lv. 800 · 5★', text: 'Caulifla\u2019s partner (Destruction DEF debuff), second-team carry.' },
+  { name: 'Tournament of Power No. 17', meta: 'UR · Lv. 800 · 3★', text: 'defensive support option.' },
+  { name: 'Majin Buu', meta: 'SSR+ · Lv. 800 · 4★', text: 'bench tank/support.' },
 ]
 
 const endgameBuilds: { name: string; members: { name: string; slot: string }[]; why: string; who: string; note?: string }[] = [
@@ -53,42 +77,37 @@ const endgameBuilds: { name: string; members: { name: string; slot: string }[]; 
 
 export default function MetaTeam() {
   return (<section>
-    <h1>Meta Team – The Editor’s Roster, Ranked</h1>
-    <p className="muted">This page ranks <strong>the nine fighters on the editor’s own account</strong> by long-term meta value – roles and synergies over momentary power. Tier, element, role and focus for every fighter come from {SOURCE_TIER}. The ranking and the team-building logic below are <strong>editorial recommendations</strong>; where a verdict comes from hands-on play instead of the source, it is labelled as an editorial note.</p>
-    <p className="note">📝 Based on the editor’s known roster (74h played); exact team size and formations vary by mode – recommendations are editorial, stats come from the cited tier-list source.</p>
+    <h1>⭐ Vegetarox's Current Team — Server S138 (updated Dec 24, 2026)</h1>
+    <p className="muted">My real in-game formation right now: all three UTR heroes, ~9.33M team power.</p>
+    <p className="note">📝 Tier, element, role and focus for every fighter come from {SOURCE_TIER}. Levels, stars and links are from my own account (Dec 24, 2026); exact team size and formations vary by mode.</p>
 
-    {groups.map(g => (
-      <div key={g.id}>
-        <h2>{g.title}</h2>
-        <p className="muted">{g.blurb}</p>
+    {currentTeam.map(row => (
+      <div key={row.heading}>
+        <h2>{row.heading}</h2>
         <div className="grid">
-          {metaRoster.filter(p => p.group === g.id).map(p => {
-            const f = byName.get(p.name)!
-            return (<div className="card" key={p.name}>
+          {row.members.map(m => {
+            const f = byName.get(m.name)!
+            return (<div className="card" key={m.name}>
               <FighterArt fighter={f} />
               <span className={`tier t${f.tier}`}>{f.tier}</span>
-              <h3>#{metaRoster.indexOf(p) + 1} <Link to={`/characters/${fighterSlug(f.name)}`}>{f.name}</Link></h3>
+              <h3><Link to={`/characters/${fighterSlug(f.name)}`}>{f.name}</Link></h3>
+              <p><strong>{m.meta}</strong></p>
               <p>{f.element} · {f.role}</p>
               <p className="muted">{f.focus}</p>
-              <p>{p.reason}</p>
-              {p.editorial && <p className="note">📝 {p.editorial}</p>}
+              <p>{m.text}</p>
             </div>)
           })}
         </div>
       </div>
     ))}
 
-    <h2>🧩 Team-Building Logic – Which Roles a Strong Team Needs</h2>
-    <p className="muted">Editorial recommendation, derived only from the focus texts of the fighters above. Fill these roles first; the exact slots depend on the mode you are playing.</p>
-    <div className="grid">
-      <div className="card"><h3>🔋 Rage Battery</h3><p><strong>Golden Frieza</strong> – steals enemy Rage and shares it with all allies. Faster Ultimates for the whole team is the single biggest synergy lever in this roster.</p></div>
-      <div className="card"><h3>🎯 Main DPS</h3><p><strong>Super Saiyan Caulifla</strong> – best raw DPS in the source list, with the survivability to stay on the field. Everything else exists to make her hit more often and harder.</p></div>
-      <div className="card"><h3>📣 Team Buffs</h3><p><strong>Kami Piccolo</strong> (ATK, Lifesteal, Haste) and <strong>Super Saiyan Blue Vegeta</strong> (ATK/Crit) multiply the whole team’s output instead of adding one more lone damage dealer.</p></div>
-      <div className="card"><h3>⚔️ Sub-DPS / Debuff</h3><p><strong>Super Saiyan Blue Goku</strong> – burst combo damage plus DEF reduction on the enemy, the pairing the source list itself suggests next to Caulifla.</p></div>
-      <div className="card"><h3>🛡️ Support & Healing</h3><p><strong>Whis</strong> (damage sharing, massive healing, shield, dispel) as the sustain core, with <strong>Android 17</strong> (defensive healing and shield) as the No. 17-style second shielding layer when a mode demands more durability.</p></div>
-      <div className="card"><h3>🧱 Control & Durability (flex)</h3><p><strong>Majin Buu</strong> – AOE Imprison and survival tools for drawn-out fights. The flex slot: swap him in when control beats raw damage, not a default pick.</p></div>
-    </div>
-    <p className="muted">The honest exception: <strong>Goku Black (Rose)</strong> is SS tier in the source list, but sits on the bench here – in the editor’s own fights he felt noticeably weaker than that ranking suggests. We keep the source tier visible everywhere and mark the downgrade as what it is: an editorial verdict, to be verified in practice. Full rankings on the <Link to="/tier-list">tier list</Link>, all fighters on the <Link to="/characters">characters page</Link>.</p>
+    <h2>🪑 Bench / Second Team</h2>
+    <ul>
+      {bench.map(b => (
+        <li key={b.name}><strong>{b.name}</strong> ({b.meta}) — {b.text}</li>
+      ))}
+    </ul>
+    <p className="muted">Full rankings on the <Link to="/tier-list">tier list</Link>, all fighters on the <Link to="/characters">characters page</Link>, and the three UTR heroes in detail on the <Link to="/utr-heroes">UTR Heroes page</Link>.</p>
 
     <h2>🏆 Endgame Team Builds</h2>
     <p className="muted">Endgame Team Builds — built from kit synergies and community feedback, updated Dec 24, 2026. Every fighter fact below comes from {SOURCE_TIER}; the compositions themselves are editorial recommendations.</p>

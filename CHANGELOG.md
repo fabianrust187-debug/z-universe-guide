@@ -1,5 +1,8 @@
 # Changelog
 
+## v2.7 – Google Analytics 4 added – Dec 25, 2026
+- The site now measures real visitors with **Google Analytics 4** (gtag.js, measurement ID G-YVM2GCNR82) instead of relying on raw Cloudflare request counts. No content changes.
+
 ## v2.6 – Jiren added + current team update – Dec 25, 2026
 - **Jiren joins the roster as fighter No. 55** (tier list, characters overview, detail page /characters/jiren, sitemap now 62 URLs). He was not covered by the original Gamegoin list, so his **SS placement is editorial**: the site owner plays him in his main team (Lv. 850, limited UTR) and community feedback rates the UTR fighters at the top. Element/role details stay marked "to be verified in game" until a source documents his kit – nothing invented.
 - **Current Team (Meta Team page):** Jiren (UTR, Lv. 850) takes the Front Row spot next to Broly; **Golden Frieza rotates to the Bench** as the Rage battery option. Back Row (SSB Vegito, Caulifla, Vados and Champa) and Assist (SSJ4 Vegeta) unchanged; team power now ~10.3M with all four UTR heroes. The Endgame Team Builds below are unchanged.

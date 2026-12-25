@@ -14,7 +14,7 @@ import './index.css'
 // All routes are registered here AND in public/sitemap.xml + pagePreviews below,
 // so every route is reachable and indexable from day one.
 // Character detail pages use the route pattern '/characters/:slug' – one page
-// per fighter (55 URLs); every concrete URL is listed in public/sitemap.xml.
+// per fighter (56 URLs); every concrete URL is listed in public/sitemap.xml.
 export const pagePreviews = ['/', '/tier-list', '/codes', '/characters', '/characters/:slug', '/meta-team', '/guides/beginner', '/about']
 const router = createBrowserRouter([{ path: '/', element: <Layout />, children: [
   { index: true, element: <Home /> },

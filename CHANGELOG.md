@@ -1,5 +1,11 @@
 # Changelog
 
+## v2.8 – Real in-game skills for all UTR/UR fighters + SSJ4 Son-Goku added + verdicts – Dec 26, 2026
+- **Real skills on the character pages:** all 21 UTR/UR fighters now show their actual in-game skill texts (Skill, Ultimate, Link Passive, Passives, Talent) on their detail pages – transcribed word-for-word (original German wording) from the in-game compendium preview (LV. 2000, Awakening 60) in our own screen recordings from Dec 25, 2026. Parts that were cut off or unreadable in the recordings are openly marked, and popups that were not opened are listed as missing – nothing is invented or filled in. Affected gaps: Jiren's Ultimate popup, SSB Vegeta's two Passives, Zamasu's Ultimate/second Passive/Talent, one Passive each of SSB Goku and ToP No. 17, plus a few unreadable numbers (ToP No. 17's Link Passive, Mystic Gohan's Masenko and Siegesverfolgung, Whis' Snackzeit, SSJ4 Vegeta's Talent).
+- **New fighter No. 56: Super Saiyan 4 Goku (UR)** – he exists in game but was missing from the roster. Editorial **S** placement (not covered by the original Gamegoin list), with his full transcribed kit on /characters/super-saiyan-4-goku. Sitemap now 63 URLs.
+- **Jiren verified in game:** element Dark, role Assassin (previously "to be verified"); his transcribed kit is now on his page.
+- **New "⚖️ Is he good?" verdict** on every one of the 56 character pages: a short editorial judgement derived only from the documented tier, role and kit.
+
 ## v2.7 – Google Analytics 4 added – Dec 25, 2026
 - The site now measures real visitors with **Google Analytics 4** (gtag.js, measurement ID G-YVM2GCNR82) instead of relying on raw Cloudflare request counts. No content changes.
 

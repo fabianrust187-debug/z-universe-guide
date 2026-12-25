@@ -1,5 +1,9 @@
 # Changelog
 
+## v2.6 – Jiren added + current team update – Dec 25, 2026
+- **Jiren joins the roster as fighter No. 55** (tier list, characters overview, detail page /characters/jiren, sitemap now 62 URLs). He was not covered by the original Gamegoin list, so his **SS placement is editorial**: the site owner plays him in his main team (Lv. 850, limited UTR) and community feedback rates the UTR fighters at the top. Element/role details stay marked "to be verified in game" until a source documents his kit – nothing invented.
+- **Current Team (Meta Team page):** Jiren (UTR, Lv. 850) takes the Front Row spot next to Broly; **Golden Frieza rotates to the Bench** as the Rage battery option. Back Row (SSB Vegito, Caulifla, Vados and Champa) and Assist (SSJ4 Vegeta) unchanged; team power now ~10.3M with all four UTR heroes. The Endgame Team Builds below are unchanged.
+
 ## v2.5 – Meta Team updated to my current formation – Dec 24, 2026
 - The Meta Team page (/meta-team) now shows **Vegetarox's current in-game team on server S138** instead of the old Core / Strong / Bench roster ranking: **Front Row** – Broly (UTR, Lv. 800, 2★, linked) and Golden Frieza (UR, Lv. 850); **Back Row** – Super Saiyan Blue Vegito (UTR, Lv. 900, 3★, linked, ~2.02M power), Super Saiyan Caulifla (SSR+, Lv. 900, 2★) and Vados and Champa (UTR, Lv. 850, 3★, linked to Kami Piccolo); **Assist** – Super Saiyan 4 Vegeta (UR, Lv. 800, 5★). All three UTR heroes in one formation, ~9.33M team power.
 - New **Bench / Second Team** list: Kami Piccolo (now the link partner for Vados, first swap-in for his ATK/Lifesteal/Haste buffs), Super Saiyan Blue Goku (Caulifla's partner, second-team carry), Tournament of Power No. 17 (defensive support) and Majin Buu (bench tank/support).

@@ -15,6 +15,7 @@ export const fighters: Fighter[] = [
   { name: 'Kami Piccolo', tier: 'SS', element: 'Battle', role: 'Support / Ally Buff', focus: 'Team ATK, Lifesteal and Haste buffs' , image: 'https://dragonball-api.com/characters/picolo_normal.webp' },
   { name: 'Vegito', tier: 'SS', element: 'Light', role: 'Warrior / Tank', focus: 'Taunt, Stun, Damage Reduction, self-healing' , image: 'https://dragonball-api.com/transformaciones/Vegetto.webp' },
   { name: 'Tournament of Power No. 17', tier: 'SS', element: 'Dark', role: 'Support', focus: 'High healing, team Ultimate DMG Taken Reduction' , image: 'https://dragonball-api.com/characters/17_Artwork.webp' },
+  { name: 'Jiren', tier: 'SS', element: 'Unknown', role: 'Warrior', focus: 'Limited UTR fighter – full skill details to be verified in game.', note: 'Added Dec 25, 2026 – not covered by the original Gamegoin list. SS placement is editorial: the site owner plays Jiren in his main team (Lv. 850, limited UTR) and community feedback rates the UTR fighters at the top.' , image: 'https://dragonball-api.com/characters/Jiren.webp' },
   { name: 'Super Saiyan Blue Goku', tier: 'S', element: 'Dark', role: 'Assassin / Burst Combo', focus: 'Destruction debuff: enemy DEF -20%; best Sub-DPS, pairs with Caulifla', note: 'Top of S tier: the best Sub-DPS in this range – pair him with Caulifla. His Destruction debuff cuts enemy DEF by 20%, but his own damage scaling keeps him below SS as a main DPS.' , image: 'https://dragonball-api.com/transformaciones/goku_ssjb.webp' },
   { name: 'Toppo', tier: 'S', element: 'Dark', role: 'Warrior', focus: 'Destruction State debuffs, True Damage, Collapse, revive once per battle', note: 'Community-adjusted v2 (Dec 23, 2026): moved down from SS to S – Revive, True Damage and Collapse are strong, but his damage and overall impact sit below the SS core.' , image: 'https://dragonball-api.com/characters/Toppo.webp' },
   { name: 'Zamasu', tier: 'S', element: 'Light', role: 'Support', focus: 'Revive, healing, offensive buffs' , image: 'https://static.wikia.nocookie.net/dragonball/images/5/59/Zamasu_DBS_Ep_53_006.png/revision/latest/scale-to-width-down/532?cb=20180820041712' },
@@ -85,7 +86,7 @@ export function fighterSlug(name: string): string {
   return name.toLowerCase().replace(/&/g, ' and ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
 }
 /** Map slug -> fighter. Slugs are checked for collisions at build time by the
- *  sitemap generation and are unique for the current 54-fighter roster. */
+ *  sitemap generation and are unique for the current 55-fighter roster. */
 export const fightersBySlug: Map<string, Fighter> = (() => {
   const m = new Map<string, Fighter>()
   for (const f of fighters) {

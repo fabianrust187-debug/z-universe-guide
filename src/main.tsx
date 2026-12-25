@@ -8,15 +8,14 @@ import CodesPage from './pages/Codes'
 import Characters from './pages/Characters'
 import CharacterDetail from './pages/CharacterDetail'
 import MetaTeam from './pages/MetaTeam'
-import UtrHeroes from './pages/UtrHeroes'
 import Beginner from './pages/Beginner'
 import About from './pages/About'
 import './index.css'
 // All routes are registered here AND in public/sitemap.xml + pagePreviews below,
 // so every route is reachable and indexable from day one.
 // Character detail pages use the route pattern '/characters/:slug' – one page
-// per fighter (54 URLs); every concrete URL is listed in public/sitemap.xml.
-export const pagePreviews = ['/', '/tier-list', '/codes', '/characters', '/characters/:slug', '/meta-team', '/utr-heroes', '/guides/beginner', '/about']
+// per fighter (55 URLs); every concrete URL is listed in public/sitemap.xml.
+export const pagePreviews = ['/', '/tier-list', '/codes', '/characters', '/characters/:slug', '/meta-team', '/guides/beginner', '/about']
 const router = createBrowserRouter([{ path: '/', element: <Layout />, children: [
   { index: true, element: <Home /> },
   { path: 'tier-list', element: <TierList /> },
@@ -24,7 +23,6 @@ const router = createBrowserRouter([{ path: '/', element: <Layout />, children: 
   { path: 'characters', element: <Characters /> },
   { path: 'characters/:slug', element: <CharacterDetail /> },
   { path: 'meta-team', element: <MetaTeam /> },
-  { path: 'utr-heroes', element: <UtrHeroes /> },
   { path: 'guides/beginner', element: <Beginner /> },
   { path: 'about', element: <About /> },
 ]}])

@@ -8,7 +8,7 @@ const currentTeam: { heading: string; members: { name: string; meta: string; tex
     heading: '🛡️ Front Row',
     members: [
       { name: 'Broly', meta: 'UTR · Lv. 800 · 2★ · Linked', text: 'Main tank & damage, Rampage carry.' },
-      { name: 'Golden Frieza', meta: 'UR · Lv. 850', text: 'Rage battery & control.' },
+      { name: 'Jiren', meta: 'UTR · Lv. 850', text: 'Limited UTR – new core member (since Dec 25).' },
     ],
   },
   {
@@ -31,6 +31,7 @@ const bench: { name: string; meta: string; text: string }[] = [
   { name: 'Super Saiyan Blue Goku', meta: 'UR · Lv. 800 · 5★', text: 'Caulifla\u2019s partner (Destruction DEF debuff), second-team carry.' },
   { name: 'Tournament of Power No. 17', meta: 'UR · Lv. 800 · 3★', text: 'defensive support option.' },
   { name: 'Majin Buu', meta: 'SSR+ · Lv. 800 · 4★', text: 'bench tank/support.' },
+  { name: 'Golden Frieza', meta: 'UR · Lv. 850', text: 'Rage battery option – rotated out for Jiren.' },
 ]
 
 const endgameBuilds: { name: string; members: { name: string; slot: string }[]; why: string; who: string; note?: string }[] = [
@@ -77,9 +78,9 @@ const endgameBuilds: { name: string; members: { name: string; slot: string }[]; 
 
 export default function MetaTeam() {
   return (<section>
-    <h1>⭐ Vegetarox's Current Team — Server S138 (updated Dec 24, 2026)</h1>
-    <p className="muted">My real in-game formation right now: all three UTR heroes, ~9.33M team power.</p>
-    <p className="note">📝 Tier, element, role and focus for every fighter come from {SOURCE_TIER}. Levels, stars and links are from my own account (Dec 24, 2026); exact team size and formations vary by mode.</p>
+    <h1>⭐ Vegetarox's Current Team — Server S138 (updated Dec 25, 2026)</h1>
+    <p className="muted">My real in-game formation right now: all four UTR heroes, ~10.3M team power.</p>
+    <p className="note">📝 Tier, element, role and focus for every fighter come from {SOURCE_TIER}. Levels, stars and links are from my own account (Dec 25, 2026); exact team size and formations vary by mode.</p>
 
     {currentTeam.map(row => (
       <div key={row.heading}>

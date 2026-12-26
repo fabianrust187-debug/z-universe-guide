@@ -88,7 +88,7 @@ export default function MetaTeam() {
         <div className="grid">
           {row.members.map(m => {
             const f = byName.get(m.name)!
-            return (<div className="card" key={m.name}>
+            return (<div className="card fighter-card" key={m.name}>
               <FighterArt fighter={f} />
               <span className={`tier t${f.tier}`}>{f.tier}</span>
               <h3><Link to={`/characters/${fighterSlug(f.name)}`}>{f.name}</Link></h3>
@@ -103,7 +103,7 @@ export default function MetaTeam() {
     ))}
 
     <h2>🪑 Bench / Second Team</h2>
-    <ul>
+    <ul className="bench-list">
       {bench.map(b => (
         <li key={b.name}><strong>{b.name}</strong> ({b.meta}) — {b.text}</li>
       ))}
@@ -118,7 +118,7 @@ export default function MetaTeam() {
         <div className="grid">
           {b.members.map(m => {
             const f = byName.get(m.name)!
-            return (<div className="card" key={m.name}>
+            return (<div className="card fighter-card" key={m.name}>
               <FighterArt fighter={f} />
               <span className={`tier t${f.tier}`}>{f.tier}</span>
               <h3><Link to={`/characters/${fighterSlug(f.name)}`}>{f.name}</Link></h3>

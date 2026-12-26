@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><circle cx="50" cy="50" r="46" fill="#f97316"/><text x="50" y="66" font-size="52" font-family="Arial" font-weight="bold" text-anchor="middle" fill="#fff">Z</text></svg>
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<radialGradient id="a" cx=".35" cy=".24" r=".75"><stop stop-color="#fff382"/><stop offset=".58" stop-color="#ffab13"/><stop offset="1" stop-color="#ee5003"/></radialGradient>
+<circle cx="24" cy="24" r="22" fill="url(#a)" stroke="#ffb01d" stroke-width="2"/>
+<path id="s" fill="#ca2405" d="M17 11l1.6 4 4.4.3-3.4 2.8 1.1 4.3-3.7-2.5-3.7 2.5 1-4.3-3.4-2.8 4.5-.3z"/>
+<use href="#s" x="14"/><use href="#s" y="13"/><use href="#s" x="14" y="13"/>
+<ellipse cx="14" cy="8" rx="6" ry="2" transform="rotate(-32 14 8)" fill="white" opacity=".85"/>
+</svg>

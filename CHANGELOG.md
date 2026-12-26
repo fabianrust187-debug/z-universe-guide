@@ -1,5 +1,8 @@
 # Changelog
 
+## v3.3 – Tier list: UTR Vegito S → SSS (official Discord feedback) – Dec 26, 2026
+- **Super Saiyan Blue Vegito moves from S to SSS:** In the official Z Universe Discord, the server team pushed back on his S placement – "UTR Vegito is not a tank but a DPS – UTR is SSS, best dmg dealer in the game". With his full kit documented since v3.1/v3.2 (Final Kamehameha up to 600%, scaling with his Potential types; Omega Final Explosion), we agree: Vegito now sits in SSS next to Broly. His fighter note and his "Is he good?" verdict were updated accordingly, and the "Why we changed it" box on the tier list page documents this step. The list stays community-adjusted – feedback keeps shaping it.
+
 ## v3.2 – Final missing passive added (ToP No. 17): all 21 UTR/UR fighters now 100% complete – Dec 26, 2026
 - **The roster is complete:** Fabian supplied the very last missing popup as a screenshot – ToP No. 17's second character Passive **"Peace Guardian"** (Lv.1: whenever an allied hero is hit by an enemy Ultimate, No. 17 gains a buff stack of ATK +1% for the whole battle, max. 5 stacks; Lv.2: when an ally is hit by an enemy special technique, he additionally restores 20 Rage; Lv.3: Attack increases are raised to 2% and Rage regeneration to 40 points). With this, **all 21 UTR/UR fighters have their complete in-game kits documented** – no popup is missing anymore. The v3.1 note about No. 17's missing Passive is superseded by this entry.
 

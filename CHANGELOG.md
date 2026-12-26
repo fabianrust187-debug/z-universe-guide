@@ -1,5 +1,9 @@
 # Changelog
 
+## v3.0 – New Dragon Ball design live + all skill texts translated to English – Dec 26, 2026
+- **New design live:** the "Energy Burst" design that won the community comparison on the test branch is now the site's design – deep-space dark theme with Goku orange / energy blue / gold, pure-CSS Dragon Balls, Bebas Neue + Space Grotesk typography and glowing fighter cards.
+- **All skill texts now in English:** the in-game skill texts of the 21 UTR/UR fighters were recorded from the German game version on Dec 25, 2026 and are now faithfully translated to English (skill names, descriptions and all values unchanged; "to be verified" markers kept). The detail pages state this origin openly.
+
 ## v2.8 – Real in-game skills for all UTR/UR fighters + SSJ4 Son-Goku added + verdicts – Dec 26, 2026
 - **Real skills on the character pages:** all 21 UTR/UR fighters now show their actual in-game skill texts (Skill, Ultimate, Link Passive, Passives, Talent) on their detail pages – transcribed word-for-word (original German wording) from the in-game compendium preview (LV. 2000, Awakening 60) in our own screen recordings from Dec 25, 2026. Parts that were cut off or unreadable in the recordings are openly marked, and popups that were not opened are listed as missing – nothing is invented or filled in. Affected gaps: Jiren's Ultimate popup, SSB Vegeta's two Passives, Zamasu's Ultimate/second Passive/Talent, one Passive each of SSB Goku and ToP No. 17, plus a few unreadable numbers (ToP No. 17's Link Passive, Mystic Gohan's Masenko and Siegesverfolgung, Whis' Snackzeit, SSJ4 Vegeta's Talent).
 - **New fighter No. 56: Super Saiyan 4 Goku (UR)** – he exists in game but was missing from the roster. Editorial **S** placement (not covered by the original Gamegoin list), with his full transcribed kit on /characters/super-saiyan-4-goku. Sitemap now 63 URLs.

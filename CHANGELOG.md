@@ -1,5 +1,9 @@
 # Changelog
 
+## v3.1 – All remaining UTR/UR skills completed from Fabian's screenshots – Dec 26, 2026
+- **Every gap from the v2.8 skill transcription is now closed:** Fabian supplied the missing popups as screenshots, and the completed texts are live on the character pages – Jiren's Ultimate "Mighty Strike" (530/745/960%), SSB Vegeta's two character Passives, Zamasu's Ultimate "Zero Mortals Plan" (incl. the [Field of Annihilation] effect), his "Immortal Body" Passive and his Talent, SSB Goku's "Blue Kaioken" Passive, ToP No. 17's Link Passive "Infinite Energy" with all values (incl. the [Energy] and [Soul Protection] effects), Mystic Gohan's "Explosive Masenko" and "Victory Pursuit" numbers, the Talents of SSJ4 Vegeta and Vados & Champa, Whis' confirmed "Snack Time" values (250/400 Rage) and his Talent's Lv.5, plus SSB Vegito's completed Skill (renamed "Omega Final Explosion", Lv.3/Lv.4) and Ultimate Lv.3 with the [Outbreak] and [Potential · Rage] effects.
+- **One honest remainder:** ToP No. 17's second character Passive was never opened in any recording or screenshot, so it stays marked as missing on his page – not guessed. A few cut-off line endings elsewhere also remain marked as such.
+
 ## v3.0 – New Dragon Ball design live + all skill texts translated to English – Dec 26, 2026
 - **New design live:** the "Energy Burst" design that won the community comparison on the test branch is now the site's design – deep-space dark theme with Goku orange / energy blue / gold, pure-CSS Dragon Balls, Bebas Neue + Space Grotesk typography and glowing fighter cards.
 - **All skill texts now in English:** the in-game skill texts of the 21 UTR/UR fighters were recorded from the German game version on Dec 25, 2026 and are now faithfully translated to English (skill names, descriptions and all values unchanged; "to be verified" markers kept). The detail pages state this origin openly.

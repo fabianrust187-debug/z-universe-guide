@@ -1,5 +1,8 @@
 # Changelog
 
+## v3.5 – Tier list cards now show the character artwork – Dec 30, 2026
+- **Artwork on the tier list:** every fighter card on /tier-list now shows the same character artwork as the Characters overview (transparent renders floating over the element-coloured backdrop), and the fighter names link to their detail pages. The tier list header now shows the current update date (Dec 30, 2026, v3.4 Kefla) instead of the old v2 line.
+
 ## v3.4 – New fighter No. 57: Kefla (limited UTR) – Dec 30, 2026
 - **Kefla joins the roster** (tier list, characters overview, detail page /characters/kefla, sitemap now 64 URLs). She was released in game today as a limited UTR – the Potara fusion of Caulifla and Kale ("Twin Green Flames"). Her **SS placement is editorial, level with Jiren**: release-day community tests rate her at the very top (a Lv. 1 trial Kefla already posted MVP damage; showcase reviewers call her a ranged stacking hyper carry whose basic attacks build Blast Cannon charges into a Berserker Impact mode, with permanent ATK stacks whenever any hero falls). Her element and her full in-game skill transcription are still being verified in game and will replace the preliminary entry – nothing invented, as always.
 

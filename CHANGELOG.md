@@ -1,5 +1,8 @@
 # Changelog
 
+## v3.6 – Kefla gets a transparent FighterZ render – Dec 31, 2026
+- **Kefla's artwork swapped:** instead of the Toriyama illustration, her cards and detail page now show a transparent Dragon Ball FighterZ render in her canonical colours (purple outfit, green Super Saiyan hair) – it floats over the element backdrop like the other renders. Credit added on /about.
+
 ## v3.5 – Tier list cards now show the character artwork – Dec 30, 2026
 - **Artwork on the tier list:** every fighter card on /tier-list now shows the same character artwork as the Characters overview (transparent renders floating over the element-coloured backdrop), and the fighter names link to their detail pages. The tier list header now shows the current update date (Dec 30, 2026, v3.4 Kefla) instead of the old v2 line.
 

@@ -272,6 +272,7 @@ li{margin:5px 0}
 .el-battle{background:radial-gradient(120% 130% at 50% 0%, #dc2626 0%, #6d1420 52%, #17060d 100%)}
 .el-skill{background:radial-gradient(120% 130% at 50% 0%, #059669 0%, #0a4a38 52%, #04140f 100%)}
 .el-spd{background:radial-gradient(120% 130% at 50% 0%, #2563eb 0%, #173a75 52%, #050f24 100%)}
+.el-tba{background:radial-gradient(120% 130% at 50% 0%, #64748b 0%, #2b3648 52%, #0a0e18 100%)}
 
 /* ---------- Character detail ---------- */
 .detail-head{text-align:left;margin-bottom:6px}

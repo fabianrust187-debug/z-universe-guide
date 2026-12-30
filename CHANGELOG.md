@@ -1,5 +1,8 @@
 # Changelog
 
+## v3.4 – New fighter No. 57: Kefla (limited UTR) – Dec 30, 2026
+- **Kefla joins the roster** (tier list, characters overview, detail page /characters/kefla, sitemap now 64 URLs). She was released in game today as a limited UTR – the Potara fusion of Caulifla and Kale ("Twin Green Flames"). Her **SS placement is editorial, level with Jiren**: release-day community tests rate her at the very top (a Lv. 1 trial Kefla already posted MVP damage; showcase reviewers call her a ranged stacking hyper carry whose basic attacks build Blast Cannon charges into a Berserker Impact mode, with permanent ATK stacks whenever any hero falls). Her element and her full in-game skill transcription are still being verified in game and will replace the preliminary entry – nothing invented, as always.
+
 ## v3.3 – Tier list: UTR Vegito S → SSS (official Discord feedback) – Dec 26, 2026
 - **Super Saiyan Blue Vegito moves from S to SSS:** In the official Z Universe Discord, the server team pushed back on his S placement – "UTR Vegito is not a tank but a DPS – UTR is SSS, best dmg dealer in the game". With his full kit documented since v3.1/v3.2 (Final Kamehameha up to 600%, scaling with his Potential types; Omega Final Explosion), we agree: Vegito now sits in SSS next to Broly. His fighter note and his "Is he good?" verdict were updated accordingly, and the "Why we changed it" box on the tier list page documents this step. The list stays community-adjusted – feedback keeps shaping it.
 

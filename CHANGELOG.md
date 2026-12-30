@@ -1,5 +1,8 @@
 # Changelog
 
+## v3.7 – Tier list goes compact: no more endless scrolling – Dec 31, 2026
+- **Compact tier list cards:** the tier list is an overview, so its cards are now much smaller – 120px artwork instead of 200px, a tighter grid (more fighters per row), the focus text clamped to two lines, and the long editorial notes no longer inflate the cards (they remain on the character detail pages). A single card previously filled a whole tablet screen; the full list is now scannable in a few scrolls.
+
 ## v3.6 – Kefla gets a transparent FighterZ render – Dec 31, 2026
 - **Kefla's artwork swapped:** instead of the Toriyama illustration, her cards and detail page now show a transparent Dragon Ball FighterZ render in her canonical colours (purple outfit, green Super Saiyan hair) – it floats over the element backdrop like the other renders. Credit added on /about.
 

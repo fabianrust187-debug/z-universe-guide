@@ -1,5 +1,9 @@
 # Changelog
 
+## v3.9 – Seven fighters get transparent renders (Marukito pack) – Dec 31, 2026
+- **Transparent artwork, self-hosted:** Cooler, Goku Black, Goku Black (Rose), Zamasu, Super Saiyan Cabba, Super Saiyan Kale and Super Saiyan Caulifla previously used framed Fandom images – they now use clean transparent renders from the Marukito community render pack, hosted in this repo under /images. All 237 pack renders were reviewed; these seven were the matches for our roster.
+- Still on framed images (not in the pack, sources being checked): Vados and Champa, Bojack, Android 21, Xiaofang, Ribrianne, Dabura, King Cold, Pikkon, Botamo, Frost, Turles, Uub, Kakunsa.
+
 ## v3.8 – "Why we changed it" box removed from the tier list – Dec 31, 2026
 - The tier list page drops its "Why we changed it" info box – the page stays a clean, compact overview. The adjustment history is not lost: it remains documented in this changelog and in Super Saiyan Blue Vegito's fighter note on his detail page.
 

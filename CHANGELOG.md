@@ -1,5 +1,8 @@
 # Changelog
 
+## v3.8 – "Why we changed it" box removed from the tier list – Dec 31, 2026
+- The tier list page drops its "Why we changed it" info box – the page stays a clean, compact overview. The adjustment history is not lost: it remains documented in this changelog and in Super Saiyan Blue Vegito's fighter note on his detail page.
+
 ## v3.7 – Tier list goes compact: no more endless scrolling – Dec 31, 2026
 - **Compact tier list cards:** the tier list is an overview, so its cards are now much smaller – 120px artwork instead of 200px, a tighter grid (more fighters per row), the focus text clamped to two lines, and the long editorial notes no longer inflate the cards (they remain on the character detail pages). A single card previously filled a whole tablet screen; the full list is now scannable in a few scrolls.
 

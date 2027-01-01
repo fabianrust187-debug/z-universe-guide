@@ -1,5 +1,8 @@
 # Changelog
 
+## v4.1 – New guide: Link Partners – Jan 1, 2027
+- **New page: [Link Partners Guide](/guides/links).** How linking actually works (only UTR heroes can receive a link; the partner should be UR for the full star transfer; only 11 UR heroes have a link passive), the best partner for every UTR hero as visual pairing cards – Broly × SSJ4 Goku, SSB Vegito × Rosé, Jiren × SSB Goku, Kefla × Rosé, Vados & Champa × Whis – and a complete table of all 11 link passives, documented from the in-game text.
+
 ## v4.0 – Kefla verified: full kit and Light element – Jan 1, 2027
 - **Kefla is now fully documented from the owner's own in-game footage:** her element is **Light**, and all five skills are on her page with their real numbers – Meteor Explosion (Blast Cannon stacks build into 400% Heavy Ki Spheres with knockback), Gigantic Omega Explosion (300% damage behind a shield of 300% of her ATK), Fused Rampage (Overlimit stacking: +5% ATK per stack, fed by enemy Ultimates), Outbreak in Peril (permanent ATK stacks on every death, a 30% heal below 40% HP, and a survive-at-1-HP effect that absorbs the attacker's HP) plus her Training of Light talent. Every release-day community report checked out. She stays **SS** (editorial, level with Jiren).
 

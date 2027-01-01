@@ -1,5 +1,8 @@
 # Changelog
 
+## v4.0 – Kefla verified: full kit and Light element – Jan 1, 2027
+- **Kefla is now fully documented from the owner's own in-game footage:** her element is **Light**, and all five skills are on her page with their real numbers – Meteor Explosion (Blast Cannon stacks build into 400% Heavy Ki Spheres with knockback), Gigantic Omega Explosion (300% damage behind a shield of 300% of her ATK), Fused Rampage (Overlimit stacking: +5% ATK per stack, fed by enemy Ultimates), Outbreak in Peril (permanent ATK stacks on every death, a 30% heal below 40% HP, and a survive-at-1-HP effect that absorbs the attacker's HP) plus her Training of Light talent. Every release-day community report checked out. She stays **SS** (editorial, level with Jiren).
+
 ## v3.9 – Seven fighters get transparent renders (Marukito pack) – Dec 31, 2026
 - **Transparent artwork, self-hosted:** Cooler, Goku Black, Goku Black (Rose), Zamasu, Super Saiyan Cabba, Super Saiyan Kale and Super Saiyan Caulifla previously used framed Fandom images – they now use clean transparent renders from the Marukito community render pack, hosted in this repo under /images. All 237 pack renders were reviewed; these seven were the matches for our roster.
 - Still on framed images (not in the pack, sources being checked): Vados and Champa, Bojack, Android 21, Xiaofang, Ribrianne, Dabura, King Cold, Pikkon, Botamo, Frost, Turles, Uub, Kakunsa.

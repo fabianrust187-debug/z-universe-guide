@@ -6,7 +6,7 @@ import { fightersBySlug } from '../data/game'
 const titles: Record<string, string> = {
   '/': 'Z Universe Guide – Tier List, Codes & Characters for Z Universe: Energy Burst',
   '/tier-list': 'Tier List – Z Universe: Energy Burst | Z Universe Guide',
-  '/codes': 'Redeem Codes (Dec 2026) – Z Universe: Energy Burst | Z Universe Guide',
+  '/codes': 'Redeem Codes (Jan 2027) – Z Universe: Energy Burst | Z Universe Guide',
   '/characters': 'Characters & Roster – Z Universe: Energy Burst | Z Universe Guide',
   '/meta-team': 'Meta Team – Best Team from the Editor’s Roster | Z Universe Guide',
   '/guides/links': 'Link Partners Guide – Best Links for Every UTR | Z Universe Guide',

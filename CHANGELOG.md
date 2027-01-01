@@ -1,5 +1,9 @@
 # Changelog
 
+## v4.2 – New code DISCORD0101 (+ DISCORD1225 backfilled) – Jan 1, 2027
+- **DISCORD0101** added (Jan 1, 2027) – reported from the game Discord; no code tracker lists its reward yet, so it is marked "to be verified in game" until confirmed.
+- **DISCORD1225** backfilled (Dec 25, 2026): 200 Advancement Stone, 10 Advanced Radar, 288 Diamonds (Gamegoin).
+
 ## v4.1 – New guide: Link Partners – Jan 1, 2027
 - **New page: [Link Partners Guide](/guides/links).** How linking actually works (only UTR heroes can receive a link; the partner should be UR for the full star transfer; only 11 UR heroes have a link passive), the best partner for every UTR hero as visual pairing cards – Broly × SSJ4 Goku, SSB Vegito × Rosé, Jiren × SSB Goku, Kefla × Rosé, Vados & Champa × Whis – and a complete table of all 11 link passives, documented from the in-game text.
 
